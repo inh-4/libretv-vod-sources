@@ -1,13 +1,18 @@
 {
-  "name": "LibreTV 全绿点播源（7 个，已实测可达）",
+  "name": "LibreTV 点播源（12 个，均已实测可达）",
   "sites": [
+    {"key": "lzzy", "name": "量子资源", "type": 1, "api": "https://lzizy4.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1},
     {"key": "snzy", "name": "索尼资源", "type": 1, "api": "https://suonizy.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "zdzy", "name": "最大资源", "type": 1, "api": "http://zuidazy.me/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1},
     {"key": "wjzy", "name": "无尽资源", "type": 1, "api": "https://api.wujinapi.me/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "sdzy", "name": "闪电资源", "type": 1, "api": "https://sdzyapi.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "yyzy", "name": "丫丫资源", "type": 1, "api": "https://cj.yayazy.net/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1},
     {"key": "gszy", "name": "光速资源", "type": 1, "api": "https://api.guangsuapi.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1},
     {"key": "jyzy", "name": "金鹰资源", "type": 1, "api": "https://jyzyapi.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1},
     {"key": "jisu", "name": "极速资源", "type": 1, "api": "https://jszyapi.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1},
     {"key": "ffzy", "name": "非凡资源", "type": 1, "api": "https://api.ffzyapi.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1},
-    {"key": "tyzy", "name": "天涯资源", "type": 1, "api": "http://tyyszy.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1}
+    {"key": "tyzy", "name": "天涯资源", "type": 1, "api": "http://tyyszy.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "360zy", "name": "360资源", "type": 1, "api": "https://360zy.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1}
   ],
   "lives": []
 }
