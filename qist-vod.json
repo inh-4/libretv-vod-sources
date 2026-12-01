@@ -1,16 +1,13 @@
 {
-  "name": "qist-tvbox 精选点播源（10 个）",
+  "name": "LibreTV 全绿点播源（7 个，已实测可达）",
   "sites": [
-    {"key": "jisu", "name": "极速资源", "type": 1, "api": "https://jszyapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1},
     {"key": "snzy", "name": "索尼资源", "type": 1, "api": "https://suonizy.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1},
-    {"key": "ffzy", "name": "非凡资源", "type": 1, "api": "https://api.ffzyapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1},
-    {"key": "tyzy", "name": "天涯资源", "type": 1, "api": "http://tyyszy.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1},
-    {"key": "jazb", "name": "建安资源", "type": 1, "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1},
-    {"key": "lzzy", "name": "量子资源", "type": 1, "api": "https://cj.lziapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1},
-    {"key": "dytt", "name": "电影天堂", "type": 1, "api": "http://caiji.dyttzyapi.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1},
-    {"key": "ukzy", "name": "尤酷资源", "type": 1, "api": "https://api.ukuapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1},
-    {"key": "bfzy", "name": "暴风资源", "type": 1, "api": "https://bfzyapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1},
-    {"key": "bdzy", "name": "百度资源", "type": 1, "api": "https://api.apibdzy.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1}
+    {"key": "wjzy", "name": "无尽资源", "type": 1, "api": "https://api.wujinapi.me/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "gszy", "name": "光速资源", "type": 1, "api": "https://api.guangsuapi.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "jyzy", "name": "金鹰资源", "type": 1, "api": "https://jyzyapi.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "jisu", "name": "极速资源", "type": 1, "api": "https://jszyapi.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "ffzy", "name": "非凡资源", "type": 1, "api": "https://api.ffzyapi.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "tyzy", "name": "天涯资源", "type": 1, "api": "http://tyyszy.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1}
   ],
   "lives": []
 }
