@@ -1,0 +1,54 @@
+{
+  "name": "qist-tvbox-LibreTV兼容点播源（待连通性验证）",
+  "version": 2,
+  "sources": [
+    {
+      "name": "海外看",
+      "url": "https://haiwaikan.com/api.php/provide/vod",
+      "detail": "https://haiwaikan.com",
+      "isAdult": false
+    },
+    {
+      "name": "暴风资源",
+      "url": "https://bfzyapi.com/api.php/provide/vod",
+      "detail": "https://bfzyapi.com",
+      "isAdult": false
+    },
+    {
+      "name": "索尼资源",
+      "url": "https://suoniapi.com/api.php/provide/vod",
+      "detail": "https://suoniapi.com",
+      "isAdult": false
+    },
+    {
+      "name": "快帆资源",
+      "url": "https://api.kuaifan.tv/api.php/provide/vod",
+      "detail": "https://api.kuaifan.tv",
+      "isAdult": false
+    },
+    {
+      "name": "量子资源",
+      "url": "https://cj.lziapi.com/api.php/provide/vod",
+      "detail": "https://cj.lziapi.com",
+      "isAdult": false
+    },
+    {
+      "name": "非凡资源",
+      "url": "http://cj.ffzyapi.com/api.php/provide/vod",
+      "detail": "http://cj.ffzyapi.com",
+      "isAdult": false
+    },
+    {
+      "name": "乐视采集",
+      "url": "https://leshiapi.com/api.php/provide/vod",
+      "detail": "https://leshiapi.com",
+      "isAdult": false
+    },
+    {
+      "name": "百度采集",
+      "url": "https://api.apibdzy.com/api.php/provide/vod",
+      "detail": "https://api.apibdzy.com",
+      "isAdult": false
+    }
+  ]
+}
