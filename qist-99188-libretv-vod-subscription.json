@@ -1,0 +1,138 @@
+{
+  "name": "qist-tvbox-99188-LibreTV点播源合集",
+  "version": 2,
+  "sources": [
+    {
+      "name": "155（直连）",
+      "url": "https://155api.com/api.php/provide/vod",
+      "detail": "https://155api.com",
+      "isAdult": true
+    },
+    {
+      "name": "JKUN（直连）",
+      "url": "https://jkunzyapi.com/api.php/provide/vod",
+      "detail": "https://jkunzyapi.com",
+      "isAdult": true
+    },
+    {
+      "name": "乐播（直连）",
+      "url": "https://lbapi9.com/api.php/provide/vod",
+      "detail": "https://lbapi9.com",
+      "isAdult": true
+    },
+    {
+      "name": "森林（直连）",
+      "url": "https://slapibf.com/api.php/provide/vod",
+      "detail": "https://slapibf.com",
+      "isAdult": true
+    },
+    {
+      "name": "滴滴（直连）",
+      "url": "https://api.ddapi.cc/api.php/provide/vod",
+      "detail": "https://api.ddapi.cc",
+      "isAdult": true
+    },
+    {
+      "name": "越南（直连）",
+      "url": "https://vnzyz.com/api.php/provide/vod",
+      "detail": "https://vnzyz.com",
+      "isAdult": true
+    },
+    {
+      "name": "老色逼（直连）",
+      "url": "https://apilsbzy1.com/api.php/provide/vod",
+      "detail": "https://apilsbzy1.com",
+      "isAdult": true
+    },
+    {
+      "name": "废柴（直连）",
+      "url": "http://fhapi9.com/api.php/provide/vod",
+      "detail": "http://fhapi9.com",
+      "isAdult": true
+    },
+    {
+      "name": "魔法（直连）",
+      "url": "http://madouse.la/api.php/provide/vod",
+      "detail": "http://madouse.la",
+      "isAdult": true
+    },
+    {
+      "name": "精品下（直连）",
+      "url": "http://www.jingpinx.com/api.php/provide/vod",
+      "detail": "http://www.jingpinx.com",
+      "isAdult": true
+    },
+    {
+      "name": "色猫（FQ）",
+      "url": "https://caiji.semaozy.net/inc/apijson_vod.php",
+      "detail": "https://caiji.semaozy.net",
+      "isAdult": true
+    },
+    {
+      "name": "辣椒（FQ）",
+      "url": "https://apilj.com/api.php/provide/vod/at/json",
+      "detail": "https://apilj.com",
+      "isAdult": true
+    },
+    {
+      "name": "量子",
+      "url": "https://cj.lziapi.com/api.php/provide/vod",
+      "detail": "https://cj.lziapi.com",
+      "isAdult": true
+    },
+    {
+      "name": "非凡",
+      "url": "http://cj.ffzyapi.com/api.php/provide/vod",
+      "detail": "http://cj.ffzyapi.com",
+      "isAdult": true
+    },
+    {
+      "name": "非凡2",
+      "url": "https://ffzy.tv/api.php/provide/vod",
+      "detail": "https://ffzy.tv",
+      "isAdult": true
+    },
+    {
+      "name": "辣椒（成人06）",
+      "url": "http://apilj.com/api.php/provide/vod/at/json",
+      "detail": "http://apilj.com",
+      "isAdult": true
+    },
+    {
+      "name": "91麻豆",
+      "url": "http://91md.me/api.php/provide/vod",
+      "detail": "http://91md.me",
+      "isAdult": true
+    },
+    {
+      "name": "麻豆（成人16）",
+      "url": "https://api.maozyapi.com/inc/apijson_vod.php",
+      "detail": "https://api.maozyapi.com",
+      "isAdult": true
+    },
+    {
+      "name": "TT（成人18）",
+      "url": "https://apittzy.com/api.php/provide/vod",
+      "detail": "https://apittzy.com",
+      "isAdult": true
+    },
+    {
+      "name": "KK（成人23）",
+      "url": "https://kkzy.me/api.php/provide/vod",
+      "detail": "https://kkzy.me",
+      "isAdult": true
+    },
+    {
+      "name": "鲨鱼（成人24）",
+      "url": "https://shayuapi.com/api.php/provide/vod",
+      "detail": "https://shayuapi.com",
+      "isAdult": true
+    },
+    {
+      "name": "LY（成人27）",
+      "url": "https://api.apilyzy.com/api.php/provide/vod",
+      "detail": "https://api.apilyzy.com",
+      "isAdult": true
+    }
+  ]
+}
